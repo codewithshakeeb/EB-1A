@@ -17,6 +17,7 @@
   const openModalBtns = document.querySelectorAll('.open-modal-btn');
   const contactForm = document.getElementById('contact-form');
   const modalForm = document.getElementById('modal-form');
+  const heroForm = document.getElementById('hero-form');
   const faqItems = document.querySelectorAll('.faq-item');
   const revealElements = document.querySelectorAll('.reveal');
 
@@ -182,7 +183,7 @@
     });
   }
 
-  // Initialize both forms
+  // Initialize forms
   if (contactForm) {
     handleFormSubmit(
       contactForm,
@@ -196,6 +197,14 @@
       modalForm,
       document.getElementById('modal-submit-btn'),
       document.getElementById('modal-form-alert')
+    );
+  }
+  
+  if (heroForm) {
+    handleFormSubmit(
+      heroForm,
+      document.getElementById('hero-submit-btn'),
+      document.getElementById('hero-form-alert')
     );
   }
 
